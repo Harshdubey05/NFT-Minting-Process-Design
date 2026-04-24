@@ -1,8 +1,3 @@
-
-  # NFT Minting Process Design
-
-  This is a code bundle for NFT Minting Process Design. The original project is available at https://www.figma.com/design/c7rZkFeNtRIQWOvo1ojY2o/NFT-Minting-Process-Design.
-
   ## Running the code
 
   Run `npm i` to install the dependencies.
